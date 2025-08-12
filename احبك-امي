@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>أحبك أمي</title>
+  <style>
+    body {
+      background-color: #f0f8ff;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      direction: rtl;
+      color: #333;
+    }
+    h1 {
+      font-size: 4em;
+      margin-bottom: 20px;
+    }
+    .hearts {
+      font-size: 5em;
+      user-select: none;
+    }
+    .heart-blue {
+      color: #007BFF;
+      margin: 0 10px;
+    }
+    .heart-yellow {
+      color: #FFD700;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>أحبك أمي</h1>
+  <div class="hearts">
+    <span class="heart-blue">💙</span>
+    <span class="heart-yellow">💛</span>
+  </div>
+</body>
+</html>
